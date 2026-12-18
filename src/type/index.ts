@@ -58,6 +58,7 @@ export enum LLMServer {
   openrouter = "openrouter",
   atlascloud = "atlascloud",
   requesty = "requesty",
+  cheaperinference = "cheaper-inference",
   atlara = "atlara",
   deepseek = "deepseek",
 }

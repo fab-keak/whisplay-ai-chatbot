@@ -298,6 +298,15 @@ export function registerLLMPlugins(): void {
   } as LLMPlugin);
 
   pluginRegistry.register({
+    name: "cheaper-inference",
+    displayName: "Cheaper Inference",
+    version: "1.0.0",
+    type: "llm",
+    description: "Cheaper Inference via OpenAI Chat Completions",
+    activate: () => require("../../cloud-api/cheaper-inference/cheaper-inference-llm").default,
+  } as LLMPlugin);
+
+  pluginRegistry.register({
     name: "atlara",
     displayName: "Atlara LLM",
     version: "1.0.0",
